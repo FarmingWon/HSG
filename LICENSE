@@ -1,21 +1,29 @@
-MIT License
+# Non-Commercial Research License
 
-Copyright (c) 2026 wonseok
+Copyright (c) 2026 Data Science Lab. All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Permission is hereby granted, free of charge, to any person or entity obtaining a copy of this software, model weights, and associated documentation (the "Material"), to use, copy, modify, and distribute the Material solely for non-commercial academic or scientific research purposes, subject to the following conditions:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+**1. Non-Commercial Use**
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+The Material and its derivative works may not be used for commercial purposes, including commercial product development, paid services, internal business operations of for-profit entities, or commercial redistribution, without prior written permission from the copyright holder.
+
+**2. Attribution**
+
+The copyright notice and this license must be retained in all copies and derivative works of the Material. Any academic or scientific publication resulting from the use of the Material must cite the associated paper:
+
+"Hyperspherical State Geometry: Learning Normal State Manifolds for Temporal Anomaly Detection," AAAI 2027.
+
+**3. Redistribution**
+
+Redistribution of the Material and its derivative works is permitted only under the terms of this license.
+
+**4. Termination**
+
+Any violation of the terms of this license shall automatically terminate the rights granted herein.
+
+**5. Disclaimer of Warranty and Liability**
+
+THE MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. TO THE EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM OR IN CONNECTION WITH THE MATERIAL OR ITS USE.
+
+For commercial licensing inquiries, please contact: sjchun@dau.ac.kr
