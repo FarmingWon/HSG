@@ -1,28 +1,28 @@
-# Non-Commercial Research License
+Non-Commercial Research License
 
 Copyright (c) 2026 Data Science Lab. All rights reserved.
 
 Permission is hereby granted, free of charge, to any person or entity obtaining a copy of this software, model weights, and associated documentation (the "Material"), to use, copy, modify, and distribute the Material solely for non-commercial academic or scientific research purposes, subject to the following conditions:
 
-**1. Non-Commercial Use**
+1. Non-Commercial Use
 
 The Material and its derivative works may not be used for commercial purposes, including commercial product development, paid services, internal business operations of for-profit entities, or commercial redistribution, without prior written permission from the copyright holder.
 
-**2. Attribution**
+2. Attribution
 
 The copyright notice and this license must be retained in all copies and derivative works of the Material. Any academic or scientific publication resulting from the use of the Material must cite the associated paper:
 
 "Hyperspherical State Geometry: Learning Normal State Manifolds for Temporal Anomaly Detection," AAAI 2027.
 
-**3. Redistribution**
+3. Redistribution
 
 Redistribution of the Material and its derivative works is permitted only under the terms of this license.
 
-**4. Termination**
+4. Termination
 
 Any violation of the terms of this license shall automatically terminate the rights granted herein.
 
-**5. Disclaimer of Warranty and Liability**
+5. Disclaimer of Warranty and Liability
 
 THE MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. TO THE EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM OR IN CONNECTION WITH THE MATERIAL OR ITS USE.
 
