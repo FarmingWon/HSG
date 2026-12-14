@@ -1,0 +1,30 @@
+{
+  "dataset": "wadi",
+  "seed": 7,
+  "train": {
+    "file": "train.csv",
+    "rows": 3000
+  },
+  "test": {
+    "file": "test.csv",
+    "rows": 688,
+    "label_file": "test_label.csv",
+    "num_anomalous": 88,
+    "num_normal": 600
+  },
+  "selection": {
+    "train_range": [
+      738510,
+      741510
+    ],
+    "test_range": [
+      147003,
+      147691
+    ],
+    "anomaly_segment_included": [
+      147303,
+      147391
+    ],
+    "context_points": 300
+  }
+}

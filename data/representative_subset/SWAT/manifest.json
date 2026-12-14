@@ -1,0 +1,30 @@
+{
+  "dataset": "swat",
+  "seed": 600,
+  "train": {
+    "file": "train.csv",
+    "rows": 3000
+  },
+  "test": {
+    "file": "test.csv",
+    "rows": 1321,
+    "label_file": "test_label.csv",
+    "num_anomalous": 721,
+    "num_normal": 600
+  },
+  "selection": {
+    "train_range": [
+      143811,
+      146811
+    ],
+    "test_range": [
+      15080,
+      16401
+    ],
+    "anomaly_segment_included": [
+      15380,
+      16101
+    ],
+    "context_points": 300
+  }
+}

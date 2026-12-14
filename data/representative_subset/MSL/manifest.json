@@ -1,0 +1,34 @@
+{
+  "dataset": "msl",
+  "seed": 44,
+  "entities": [
+    {
+      "entity_id": "M-7",
+      "train": {
+        "file": "train.csv",
+        "rows": 1587
+      },
+      "test": {
+        "file": "test.csv",
+        "rows": 2156,
+        "label_file": "test_label.csv",
+        "num_anomalous": 101,
+        "num_normal": 2055
+      }
+    },
+    {
+      "entity_id": "D-14",
+      "train": {
+        "file": "train.csv",
+        "rows": 3000
+      },
+      "test": {
+        "file": "test.csv",
+        "rows": 2495,
+        "label_file": "test_label.csv",
+        "num_anomalous": 222,
+        "num_normal": 2273
+      }
+    }
+  ]
+}

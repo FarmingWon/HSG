@@ -1,0 +1,34 @@
+{
+  "dataset": "smd",
+  "seed": 60,
+  "entities": [
+    {
+      "entity_id": "machine-2-2",
+      "train": {
+        "file": "train.csv",
+        "rows": 3000
+      },
+      "test": {
+        "file": "test.csv",
+        "rows": 3000,
+        "label_file": "test_label.csv",
+        "num_anomalous": 11,
+        "num_normal": 2989
+      }
+    },
+    {
+      "entity_id": "machine-1-5",
+      "train": {
+        "file": "train.csv",
+        "rows": 3000
+      },
+      "test": {
+        "file": "test.csv",
+        "rows": 3000,
+        "label_file": "test_label.csv",
+        "num_anomalous": 16,
+        "num_normal": 2984
+      }
+    }
+  ]
+}

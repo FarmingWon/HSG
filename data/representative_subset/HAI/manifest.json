@@ -1,0 +1,15 @@
+{
+  "dataset": "hai",
+  "seed": 5,
+  "train": {
+    "file": "train.csv",
+    "rows": 3000
+  },
+  "test": {
+    "file": "test.csv",
+    "rows": 699,
+    "label_file": "test_label.csv",
+    "num_anomalous": 99,
+    "num_normal": 600
+  }
+}

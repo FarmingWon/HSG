@@ -1,0 +1,30 @@
+{
+  "dataset": "psm",
+  "seed": 11,
+  "train": {
+    "file": "train.csv",
+    "rows": 3000
+  },
+  "test": {
+    "file": "test.csv",
+    "rows": 931,
+    "label_file": "test_label.csv",
+    "num_anomalous": 333,
+    "num_normal": 598
+  },
+  "selection": {
+    "train_range": [
+      17324,
+      20324
+    ],
+    "test_range": [
+      6762,
+      7693
+    ],
+    "anomaly_segment_included": [
+      7062,
+      7393
+    ],
+    "context_points": 300
+  }
+}
