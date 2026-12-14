@@ -1,0 +1,47 @@
+# Paper Table 5 (Appendix D.2): the single canonical HSG configuration, used IDENTICALLY across all 8 datasets.
+# Do not add per-dataset overrides of any field in this file.
+
+model: hsg
+
+# --- Architecture (Table 5 "Architecture" block) ---
+hidden_dim: 128          # state dimension d
+num_layers: 2            # 2-layer LSTM encoder
+dropout: 0.2
+num_prototypes: 4        # K
+geometry_mode: intrinsic
+
+# --- Loss weights (Eq. 18: L = eta1*L_comp + eta2*L_smooth + eta3*L_cons + eta4*L_sep) ---
+alpha: 0.5               # eta1, compactness weight (paper: 0.5)
+beta: 0.5                # eta2, smoothness weight (paper: 0.5)
+lambda_smooth: 1.0        # multiplies beta; effective eta2 = beta*lambda_smooth = 0.5
+lambda_geometry: 0.1      # eta3, consistency (L_cons) weight (paper: 0.1)
+lambda_proto_sep: 0.1     # eta4, separation (L_sep) weight (paper: 0.1)
+separation_margin: 0.2    # delta in Eq. 22 (paper default, not swept in Table 5)
+
+# --- Always-on regularizers per paper Sec 3.6 / Appendix D.3 ---
+use_proto_separation: true
+use_soft_compactness: true
+tau_p: 1.0
+use_usage_balance_loss: true
+lambda_usage_balance: 0.1
+use_geometry_loss: true   # gates L_cons in the training objective
+
+use_margin_loss: false
+use_magnitude_score: false
+use_temporal_transition_loss: false
+
+use_geometry_score: true
+use_phi_score: true
+phi_lambda_theta: 1.0
+phi_lambda_omega: 1.0
+phi_lambda_alpha: 1.0
+phi_lambda_rho: 1.0
+
+lr: 1.0e-3
+weight_decay: 1.0e-5
+max_epochs: 100
+patience: 10
+grad_clip: 5.0
+
+threshold_method: pot
+low_speed_threshold: 1.0e-4

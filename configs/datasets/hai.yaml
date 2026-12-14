@@ -1,0 +1,5 @@
+dataset: hai
+dataset_group: multi_trace
+entity_id_field: attack_scenario
+raw_train_files: [train1.csv, train2.csv]
+raw_test_files: [test1.csv, test2.csv, test3.csv]

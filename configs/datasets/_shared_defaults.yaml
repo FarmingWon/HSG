@@ -1,0 +1,4 @@
+window_size: 10
+stride: 1
+batch_size: 128
+seed: 42

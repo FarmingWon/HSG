@@ -1,0 +1,4 @@
+dataset: msl
+dataset_group: multi_trace
+entity_id_field: chan_id
+labeled_anomalies_file: labeled_anomalies.csv

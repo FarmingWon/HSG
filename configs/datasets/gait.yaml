@@ -1,0 +1,6 @@
+dataset: gait
+dataset_group: multi_trace
+entity_id_field: subject
+detection_unit: trace
+score_pooling: top_10pct_mean
+raw_dir: gait_update

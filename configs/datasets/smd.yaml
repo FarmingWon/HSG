@@ -1,0 +1,4 @@
+dataset: smd
+dataset_group: multi_trace
+entity_id_field: machine_id
+num_channels_expected: 38

@@ -1,0 +1,5 @@
+dataset: wadi
+dataset_group: single_trace
+raw_train_file: WADI_14days_new.csv
+raw_test_file: WADI_attackdata_new.csv
+label_convention: "-1_is_attack"

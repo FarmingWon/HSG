@@ -1,0 +1,4 @@
+dataset: swat
+dataset_group: single_trace
+raw_train_file: SWaT_Dataset_Normal_v1.csv
+raw_test_file: SWaT_Dataset_Attack_v0.csv
